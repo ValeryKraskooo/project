@@ -1,0 +1,8 @@
+<h1>Наші кімнати</h1>
+
+{% for room in rooms %}
+    <h2>{{room.name}}</h2>
+    <p>{{room.location}}, {{room.price}} грн на ніч</p>
+{% empty %}
+    <p>Кімнат поки немає</p>
+{% endfor %}

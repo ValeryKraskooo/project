@@ -1,3 +1,8 @@
 from django.shortcuts import render
+from django.http import HttpResponse
+from .models import Apartment, Room, Booking
 
-# Create your views here.
+def room_list(request):
+    rooms = Room.objects.all()  
+    return render(request, "booking/room_list.html", {"rooms": rooms})
+
