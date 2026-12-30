@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <p><a href="{% url 'room_list' %}">Назад до кімнат</a></p>
+    <h1>{{ room.name }}</h1>
+    {% if room.image %}
+        <img src="{{ room.image.url }}" alt="{{ room.name }}" width="400">
+    {% endif %}
+    <p>{{ room.description }}</p>
+    <p>Локація: {{ room.location }}</p>
+    <p>Тип: {{ room.get_room_type_display }}</p>
+    <p>Місткість: {{ room.capacity }} осіб</p>
+    <p>Ціна: {{ room.price_per_night }} грн за ніч</p>
+{% endblock content %}

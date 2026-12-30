@@ -1,3 +1,9 @@
 venv\Scripts\activate
 
 pip install django pillow
+
+
+python manage.py makemigrations
+python manage.py migrate
+
+python manage.py runserver
